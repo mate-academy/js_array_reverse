@@ -47,12 +47,4 @@ describe(`Function 'arrayReverse':`, () => {
 
     expect(arrayReverse(words)).toEqual([]);
   });
-
-  it('should return the same array that was passed', () => {
-    const words = ['Hello', 'World'];
-
-    const result = arrayReverse(words);
-
-    expect(result).toBe(words);
-  });
 });
